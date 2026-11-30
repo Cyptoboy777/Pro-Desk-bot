@@ -50,3 +50,5 @@
 {"t":27,"kind":"FILTERED","sym":"survive","reason":"liquidity $6,163","ts":"2026-11-28 13:28"}
 {"t":27,"kind":"FILTERED","sym":"SUNDANCE","reason":"liquidity $1,687","ts":"2026-11-28 13:28"}
 {"t":28,"kind":"FILTERED","sym":"CHRISTMAS","reason":"liquidity $15,110","ts":"2026-11-28 21:14"}
+{"t":32,"kind":"FILTERED","sym":"SS","reason":"mint authority enabled; freeze authority enabled; LP burned only 0%; top10 holders 100%","ts":"2026-11-30 01:04"}
+{"t":32,"kind":"FILTERED","sym":"crypto","reason":"mint authority enabled; freeze authority enabled; LP burned only 0%; top10 holders 100%; liquidity $2,338","ts":"2026-11-30 01:04"}
