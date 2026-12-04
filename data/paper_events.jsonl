@@ -57,3 +57,4 @@
 {"t":37,"kind":"FILTERED","sym":"TOYS","reason":"mint authority enabled; freeze authority enabled; LP burned only 0%; top10 holders 100%; liquidity $10,982","ts":"2026-12-03 13:41"}
 {"t":37,"kind":"FILTERED","sym":"GROKTIMUS","reason":"liquidity $11,594","ts":"2026-12-03 13:41"}
 {"t":37,"kind":"FILTERED","sym":"nSAI","reason":"top10 holders 84%","ts":"2026-12-03 13:41"}
+{"t":38,"kind":"SKIP","sym":"TOYS","reason":"already ran","ts":"2026-12-04 08:28"}
