@@ -64,3 +64,4 @@
 {"t":39,"kind":"FILTERED","sym":"GROKTIMUS","reason":"liquidity $12,833","ts":"2026-12-04 17:16"}
 {"t":40,"kind":"FILTERED","sym":"fuck","reason":"mint authority enabled; freeze authority enabled; LP burned only 0%; top10 holders 100%; liquidity $9,036","ts":"2026-12-05 00:01"}
 {"t":40,"kind":"FILTERED","sym":"GROKTIMUS","reason":"liquidity $12,160","ts":"2026-12-05 00:01"}
+{"t":41,"kind":"FILTERED","sym":"fuck","reason":"mint authority enabled; freeze authority enabled; LP burned only 0%; top10 holders 100%; liquidity $9,122","ts":"2026-12-05 06:28"}
