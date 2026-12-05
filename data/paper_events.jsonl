@@ -66,3 +66,6 @@
 {"t":40,"kind":"FILTERED","sym":"GROKTIMUS","reason":"liquidity $12,160","ts":"2026-12-05 00:01"}
 {"t":41,"kind":"FILTERED","sym":"fuck","reason":"mint authority enabled; freeze authority enabled; LP burned only 0%; top10 holders 100%; liquidity $9,122","ts":"2026-12-05 06:28"}
 {"t":42,"kind":"FILTERED","sym":"qGlow","reason":"liquidity $2,952; RugCheck danger: Low Liquidity","ts":"2026-12-05 15:52"}
+{"t":43,"kind":"FILTERED","sym":"BPAD","reason":"liquidity $8,974","ts":"2026-12-05 22:33"}
+{"t":43,"kind":"FILTERED","sym":"qGlow","reason":"liquidity $2,611; RugCheck danger: Low Liquidity","ts":"2026-12-05 22:33"}
+{"t":43,"kind":"FILTERED","sym":"fuck","reason":"mint authority enabled; freeze authority enabled; LP burned only 0%; top10 holders 100%; liquidity $9,893","ts":"2026-12-05 22:33"}
