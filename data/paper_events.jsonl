@@ -69,3 +69,7 @@
 {"t":43,"kind":"FILTERED","sym":"BPAD","reason":"liquidity $8,974","ts":"2026-12-05 22:33"}
 {"t":43,"kind":"FILTERED","sym":"qGlow","reason":"liquidity $2,611; RugCheck danger: Low Liquidity","ts":"2026-12-05 22:33"}
 {"t":43,"kind":"FILTERED","sym":"fuck","reason":"mint authority enabled; freeze authority enabled; LP burned only 0%; top10 holders 100%; liquidity $9,893","ts":"2026-12-05 22:33"}
+{"t":44,"kind":"FILTERED","sym":"BPAD","reason":"liquidity $8,332","ts":"2026-12-06 03:39"}
+{"t":44,"kind":"FILTERED","sym":"NOTHING","reason":"liquidity $3,907","ts":"2026-12-06 03:39"}
+{"t":44,"kind":"FILTERED","sym":"MOG","reason":"liquidity $1,306","ts":"2026-12-06 03:39"}
+{"t":44,"kind":"FILTERED","sym":"qGlow","reason":"liquidity $2,053; RugCheck danger: Low Liquidity","ts":"2026-12-06 03:39"}
