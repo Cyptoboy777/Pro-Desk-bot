@@ -73,3 +73,7 @@
 {"t":44,"kind":"FILTERED","sym":"NOTHING","reason":"liquidity $3,907","ts":"2026-12-06 03:39"}
 {"t":44,"kind":"FILTERED","sym":"MOG","reason":"liquidity $1,306","ts":"2026-12-06 03:39"}
 {"t":44,"kind":"FILTERED","sym":"qGlow","reason":"liquidity $2,053; RugCheck danger: Low Liquidity","ts":"2026-12-06 03:39"}
+{"t":45,"kind":"FILTERED","sym":"RIKU","reason":"liquidity $4,654","ts":"2026-12-06 12:46"}
+{"t":45,"kind":"FILTERED","sym":"NOTHING","reason":"liquidity $3,602","ts":"2026-12-06 12:46"}
+{"t":45,"kind":"FILTERED","sym":"nSAI","reason":"top10 holders 84%","ts":"2026-12-06 12:46"}
+{"t":45,"kind":"FILTERED","sym":"MOG","reason":"liquidity $1,365","ts":"2026-12-06 12:46"}
