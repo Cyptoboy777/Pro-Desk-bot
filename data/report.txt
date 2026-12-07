@@ -1,18 +1,18 @@
-1070 tokens recorded, 105 passed the Risk agent
+1094 tokens recorded, 107 passed the Risk agent
 
 == about 1h after first sighting (raw price change, before any costs)
 PASSED    n=0
 REJECTED  n=0
-(919 outcomes excluded: measured later than 1.5x the horizon because runs were sparse)
+(939 outcomes excluded: measured later than 1.5x the horizon because runs were sparse)
 
 == about 6h after first sighting (raw price change, before any costs)
 PASSED    n= 37 | median   -94.1% | mean    -53.9% | up  14% | rugged/gone 22/37 | measured after 8.0h
 REJECTED  n=282 | median   -17.2% | mean    -20.9% | up  18% | rugged/gone 35/136 | measured after 8.0h
-(599 outcomes excluded: measured later than 1.5x the horizon because runs were sparse)
+(619 outcomes excluded: measured later than 1.5x the horizon because runs were sparse)
 
 == about 24h after first sighting (raw price change, before any costs)
 PASSED    n= 59 | median   -98.4% | mean    -53.4% | up  10% | rugged/gone 45/59 | measured after 25.5h
 REJECTED  n=483 | median   -31.3% | mean    -23.0% | up  16% | rugged/gone 77/248 | measured after 26.1h
-(376 outcomes excluded: measured later than 1.5x the horizon because runs were sparse)
+(396 outcomes excluded: measured later than 1.5x the horizon because runs were sparse)
 
 Small samples mean nothing. Wait for 100+ tokens per group before trusting any number.

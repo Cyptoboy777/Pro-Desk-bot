@@ -81,3 +81,4 @@
 {"t":46,"kind":"FILTERED","sym":"AppleFork","reason":"liquidity $9,328","ts":"2026-12-06 21:02"}
 {"t":46,"kind":"FILTERED","sym":"qGlow","reason":"liquidity $2,928; RugCheck danger: Low Liquidity","ts":"2026-12-06 21:02"}
 {"t":47,"kind":"FILTERED","sym":"qGlow","reason":"liquidity $2,151; RugCheck danger: Low Liquidity","ts":"2026-12-07 02:21"}
+{"t":48,"kind":"ENTER","sym":"Blip","reason":"vol 43.2x + LP burned 100%","size_pct":2.5,"slip":0.37,"ts":"2026-12-07 11:53"}
