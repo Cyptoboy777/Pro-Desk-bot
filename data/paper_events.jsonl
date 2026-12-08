@@ -83,3 +83,4 @@
 {"t":47,"kind":"FILTERED","sym":"qGlow","reason":"liquidity $2,151; RugCheck danger: Low Liquidity","ts":"2026-12-07 02:21"}
 {"t":48,"kind":"ENTER","sym":"Blip","reason":"vol 43.2x + LP burned 100%","size_pct":2.5,"slip":0.37,"ts":"2026-12-07 11:53"}
 {"t":49,"kind":"EXIT","sym":"Blip","reason":"RUG: liquidity dropped","pnl":-13.53,"ts":"2026-12-08 00:59"}
+{"t":50,"kind":"FILTERED","sym":"DOOM","reason":"liquidity $4,316","ts":"2026-12-08 11:36"}

@@ -1,3 +1,2 @@
-ticks 49 | equity $972.28 (-2.77%) | open 0 | closed 1 (wins 0, losses 1) | halted False
-realized pnl $-13.53 | avg $-13.53 per closed trade
+ticks 50 | equity $972.28 (-2.77%) | open 0 | closed 0 (wins 0, losses 0) | halted False
 Paper results on real prices with simulated fills. Small samples mean nothing.
