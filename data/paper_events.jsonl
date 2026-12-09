@@ -85,3 +85,5 @@
 {"t":49,"kind":"EXIT","sym":"Blip","reason":"RUG: liquidity dropped","pnl":-13.53,"ts":"2026-12-08 00:59"}
 {"t":50,"kind":"FILTERED","sym":"DOOM","reason":"liquidity $4,316","ts":"2026-12-08 11:36"}
 {"t":51,"kind":"FILTERED","sym":"AppleFork","reason":"liquidity $8,365","ts":"2026-12-08 22:49"}
+{"t":52,"kind":"FILTERED","sym":"ai/dec","reason":"liquidity $3,717","ts":"2026-12-09 07:21"}
+{"t":52,"kind":"FILTERED","sym":"AppleFork","reason":"liquidity $7,592","ts":"2026-12-09 07:21"}
