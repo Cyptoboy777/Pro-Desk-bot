@@ -87,3 +87,6 @@
 {"t":51,"kind":"FILTERED","sym":"AppleFork","reason":"liquidity $8,365","ts":"2026-12-08 22:49"}
 {"t":52,"kind":"FILTERED","sym":"ai/dec","reason":"liquidity $3,717","ts":"2026-12-09 07:21"}
 {"t":52,"kind":"FILTERED","sym":"AppleFork","reason":"liquidity $7,592","ts":"2026-12-09 07:21"}
+{"t":53,"kind":"FILTERED","sym":"AppleFork","reason":"liquidity $12,067","ts":"2026-12-09 22:40"}
+{"t":53,"kind":"FILTERED","sym":"ai/dec","reason":"liquidity $3,871","ts":"2026-12-09 22:40"}
+{"t":53,"kind":"FILTERED","sym":"T37","reason":"liquidity $11,519","ts":"2026-12-09 22:40"}
