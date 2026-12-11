@@ -1,6 +1,6 @@
 # Paper desk report
 
-ticks 54 | equity $972.28 (-2.77%) | open 0 | closed 3 (wins 0, losses 3) | halted False
+ticks 55 | equity $972.28 (-2.77%) | open 0 | closed 3 (wins 0, losses 3) | halted False
 realized pnl $-27.72 | avg $-9.24 per closed trade
 Paper results on real prices with simulated fills. Small samples mean nothing.
 
