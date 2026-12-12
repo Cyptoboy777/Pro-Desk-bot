@@ -1,2 +1,2 @@
-ticks 56 | equity $972.28 (-2.77%) | open 0 | closed 0 (wins 0, losses 0) | halted False
+ticks 57 | equity $972.28 (-2.77%) | open 0 | closed 0 (wins 0, losses 0) | halted False
 Paper results on real prices with simulated fills. Small samples mean nothing.
