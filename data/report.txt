@@ -1,4 +1,4 @@
-1334 tokens recorded, 124 passed the Risk agent
+1355 tokens recorded, 124 passed the Risk agent
 
 == about 1h after first sighting (raw price change, before any costs)
 PASSED    n=0
