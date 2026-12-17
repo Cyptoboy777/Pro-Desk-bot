@@ -103,3 +103,5 @@
 {"t":63,"kind":"FILTERED","sym":"TWO","reason":"liquidity $1,788","ts":"2026-12-16 12:42"}
 {"t":65,"kind":"FILTERED","sym":"JokeBear","reason":"liquidity $14,655","ts":"2026-12-17 01:53"}
 {"t":65,"kind":"FILTERED","sym":"WOMAN","reason":"liquidity $5,272","ts":"2026-12-17 01:53"}
+{"t":66,"kind":"FILTERED","sym":"DSMC","reason":"liquidity $7,115","ts":"2026-12-17 07:56"}
+{"t":66,"kind":"FILTERED","sym":"WOMAN","reason":"liquidity $4,425","ts":"2026-12-17 07:56"}
