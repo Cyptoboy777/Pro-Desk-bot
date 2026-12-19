@@ -113,3 +113,5 @@
 {"t":76,"kind":"FILTERED","sym":"Raul","reason":"liquidity $3,970","ts":"2026-12-19 07:13"}
 {"t":76,"kind":"FILTERED","sym":"WRAPPED","reason":"LP burned only 0%; top10 holders 100%; liquidity $1,328; RugCheck danger: Low Liquidity","ts":"2026-12-19 07:13"}
 {"t":77,"kind":"FILTERED","sym":"KUMAMON","reason":"liquidity $1,704","ts":"2026-12-19 13:28"}
+{"t":78,"kind":"FILTERED","sym":"Stonkuals","reason":"liquidity $12,268","ts":"2026-12-19 17:47"}
+{"t":78,"kind":"FILTERED","sym":"KUMAMON","reason":"liquidity $1,693","ts":"2026-12-19 17:47"}
