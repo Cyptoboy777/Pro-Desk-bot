@@ -3,7 +3,7 @@ elemetry — Empirical Report
 
 Generated from the append-only forward-test data. Descriptive research; not financial advice or a trading recommendation.
 
-- Recorded tokens: **1767**
+- Recorded tokens: **1789**
 - Judged at 24h: **307**
 - v1 (live rules), full sample: **NO_EDGE** — pass-group survival is not separable from reject-group survival (95% Wilson intervals overlap, or pass is worse)
 - v2 (shadow rubric), full sample: **NO_EDGE** — pass-group survival is not separable from reject-group survival (95% Wilson intervals overlap, or pass is worse)
@@ -35,11 +35,11 @@ Judged tokens in the held-out window: **106**. v2 defaults were designed and loc
 
 | window | expected | observed | missing | status | median LP delta % | median holder growth/h | median volume ratio |
 |---|---:|---:|---:|---|---:|---:|---:|
-| T+0m | 1767 | 1767 | 0 | NONE | n/a | n/a | n/a |
-| T+30m | 1749 | 810 | 939 | PARTIAL | -100 | -0.102 | 0 |
-| T+2h | 1749 | 810 | 939 | PARTIAL | -100 | -0.102 | 0 |
-| T+6h | 1729 | 810 | 919 | PARTIAL | -100 | -0.102 | 0 |
-| T+24h | 1643 | 810 | 833 | PARTIAL | -100 | -0.102 | 0 |
+| T+0m | 1789 | 1789 | 0 | NONE | n/a | n/a | n/a |
+| T+30m | 1767 | 825 | 942 | PARTIAL | -100 | -0.0647 | 0 |
+| T+2h | 1767 | 825 | 942 | PARTIAL | -100 | -0.0647 | 0 |
+| T+6h | 1749 | 825 | 924 | PARTIAL | -100 | -0.0647 | 0 |
+| T+24h | 1664 | 825 | 839 | PARTIAL | -100 | -0.0647 | 0 |
 
 ## Signals (24h)
 
