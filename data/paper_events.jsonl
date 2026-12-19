@@ -116,3 +116,5 @@
 {"t":78,"kind":"FILTERED","sym":"Stonkuals","reason":"liquidity $12,268","ts":"2026-12-19 17:47"}
 {"t":78,"kind":"FILTERED","sym":"KUMAMON","reason":"liquidity $1,693","ts":"2026-12-19 17:47"}
 {"t":79,"kind":"FILTERED","sym":"KUMAMON","reason":"liquidity $1,659","ts":"2026-12-19 20:44"}
+{"t":80,"kind":"FILTERED","sym":"CATEMAS","reason":"liquidity $2,611; RugCheck danger: Low Liquidity","ts":"2026-12-19 23:40"}
+{"t":80,"kind":"FILTERED","sym":"Stonkuals","reason":"liquidity $11,416","ts":"2026-12-19 23:40"}
