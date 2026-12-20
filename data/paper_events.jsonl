@@ -121,3 +121,6 @@
 {"t":81,"kind":"FILTERED","sym":"Dealt","reason":"LP burned only 0%; top10 holders 100%; liquidity $5,747; RugCheck danger: Low Liquidity","ts":"2026-12-20 02:48"}
 {"t":81,"kind":"FILTERED","sym":"CATEMAS","reason":"liquidity $2,518; RugCheck danger: Low Liquidity","ts":"2026-12-20 02:48"}
 {"t":82,"kind":"FILTERED","sym":"FIX6900","reason":"liquidity $4,452","ts":"2026-12-20 08:54"}
+{"t":85,"kind":"FILTERED","sym":"SANTABALLS","reason":"liquidity $1,569","ts":"2026-12-20 22:13"}
+{"t":85,"kind":"FILTERED","sym":"Stonkuals","reason":"liquidity $8,404","ts":"2026-12-20 22:13"}
+{"t":85,"kind":"FILTERED","sym":"GIGADOGE","reason":"liquidity $8,736","ts":"2026-12-20 22:13"}
