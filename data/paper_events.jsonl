@@ -126,3 +126,4 @@
 {"t":85,"kind":"FILTERED","sym":"GIGADOGE","reason":"liquidity $8,736","ts":"2026-12-20 22:13"}
 {"t":86,"kind":"FILTERED","sym":"SANTABALLS","reason":"liquidity $1,866","ts":"2026-12-21 01:26"}
 {"t":86,"kind":"FILTERED","sym":"NIKUMARU","reason":"liquidity $12,517; RugCheck danger: Creator history of rugged tokens","ts":"2026-12-21 01:26"}
+{"t":87,"kind":"FILTERED","sym":"NIKUMARU","reason":"liquidity $12,210; RugCheck danger: Creator history of rugged tokens","ts":"2026-12-21 07:31"}
