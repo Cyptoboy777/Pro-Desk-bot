@@ -129,3 +129,6 @@
 {"t":87,"kind":"FILTERED","sym":"NIKUMARU","reason":"liquidity $12,210; RugCheck danger: Creator history of rugged tokens","ts":"2026-12-21 07:31"}
 {"t":90,"kind":"FILTERED","sym":"GIGADOGE","reason":"liquidity $6,493","ts":"2026-12-22 04:50"}
 {"t":91,"kind":"FILTERED","sym":"GIGADOGE","reason":"liquidity $6,531","ts":"2026-12-22 12:20"}
+{"t":92,"kind":"ENTER","sym":"OBLIT","reason":"vol 51.7x + LP burned 100%","size_pct":2.6,"slip":0.42,"ts":"2026-12-22 19:34"}
+{"t":92,"kind":"ENTER","sym":"CLANKER","reason":"vol 22.6x + LP burned 100%","size_pct":2.6,"slip":0.35,"ts":"2026-12-22 19:34"}
+{"t":92,"kind":"FILTERED","sym":"GIGADOGE","reason":"liquidity $5,015","ts":"2026-12-22 19:34"}
