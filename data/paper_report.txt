@@ -1,4 +1,3 @@
-ticks 93 | equity $936.48 (-6.35%) | open 0 | closed 2 (wins 0, losses 2) | halted True
-realized pnl $-35.80 | avg $-17.90 per closed trade
+ticks 94 | equity $936.48 (-6.35%) | open 0 | closed 0 (wins 0, losses 0) | halted True
 flag: tick 93: HALTED, equity $936 is below the loss limit
 Paper results on real prices with simulated fills. Small samples mean nothing.
