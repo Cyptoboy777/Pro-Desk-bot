@@ -132,3 +132,6 @@
 {"t":92,"kind":"ENTER","sym":"OBLIT","reason":"vol 51.7x + LP burned 100%","size_pct":2.6,"slip":0.42,"ts":"2026-12-22 19:34"}
 {"t":92,"kind":"ENTER","sym":"CLANKER","reason":"vol 22.6x + LP burned 100%","size_pct":2.6,"slip":0.35,"ts":"2026-12-22 19:34"}
 {"t":92,"kind":"FILTERED","sym":"GIGADOGE","reason":"liquidity $5,015","ts":"2026-12-22 19:34"}
+{"t":93,"kind":"EXIT","sym":"OBLIT","reason":"stop-loss","pnl":-13.12,"ts":"2026-12-23 00:06"}
+{"t":93,"kind":"EXIT","sym":"CLANKER","reason":"RUG: liquidity dropped","pnl":-22.68,"ts":"2026-12-23 00:06"}
+{"t":93,"kind":"HALT","sym":"-","reason":"equity $936 below loss limit","ts":"2026-12-23 00:06"}
